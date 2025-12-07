@@ -1,0 +1,707 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/sabay.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Angkor&display=swap" rel="stylesheet">
+    
+    <title>Document</title>
+</head>
+<body>
+    
+    <header>
+        <div class="logo">
+        </div>
+    </header>
+    <div class="header-link">
+        <nav>
+            <div class="navlink">
+            <ul>
+                <li><a style="background-color: rgba(0, 0, 0, 0.355);" href="#"><i class="fa-solid fa-house"></i></a></li>
+                <li><a href="#">កម្សាន្ដ</a></li>
+                <li><a href="#">បច្ចេកវិទ្យា</a></li>
+                <li><a href="#">ជីវិតនិងសង្គម</a></li>
+                <li><a href="#">កីឡា</a></li>
+                <li><a href="#">AUTO TALK</a></li>
+                <li><a href="#">STARTING UP</a></li>
+            </ul>
+        </div>
+        <div class="social-media">
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <div class="profile">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+        </div>
+        </nav>
+    </div>
+
+    <div class="popup-overlay" id="searchOverlay">
+    <div class="popup-container search-popup">
+        <div class="popup-header">
+            <h2>ស្វែងរក</h2>
+            <button class="close-popup" onclick="closeSearchPopup()">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+        <div class="popup-content">
+            <div class="search-input-group">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="ស្វែងរកអត្ថបទ..." autocomplete="off">
+            </div>
+            <div class="search-suggestions">
+                <h3>ស្វែងរកពេញនិយម</h3>
+                <div class="suggestion-tags">
+                    <span class="tag">កម្សាន្ដ</span>
+                    <span class="tag">បច្ចេកវិទ្យា</span>
+                    <span class="tag">អូឡាំពិក</span>
+                    <span class="tag">កីឡា</span>
+                    <span class="tag">Toyota</span>
+                    <span class="tag">វីដេអូ</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Sign In Popup -->
+<div class="popup-overlay" id="signinOverlay">
+    <div class="popup-container signin-popup">
+        <div class="popup-header">
+            <h2>ចូលគណនី</h2>
+            <button class="close-popup" onclick="closeSigninPopup()">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+        <div class="popup-content">
+            <form id="signinForm">
+                <div class="form-group">
+                    <label for="email">អ៊ីមែល ឬលេខទូរសព្ទ</label>
+                    <input type="text" id="email" placeholder="បញ្ចូលអ៊ីមែល ឬលេខទូរសព្ទ" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">ពាក្យសម្ងាត់</label>
+                    <input type="password" id="password" placeholder="បញ្ចូលពាក្យសម្ងាត់" required>
+                </div>
+                <div class="form-options">
+                    <label class="checkbox">
+                        <input type="checkbox" id="rememberMe">
+                        <span>ចងចាំខ្ញុំ</span>
+                    </label>
+                    <a href="#" class="forgot-password">ភ្លេចពាក្យសម្ងាត់?</a>
+                </div>
+                <button type="submit" class="submit-btn">ចូល</button>
+            </form>
+            <div class="signup-link">
+                <p>មិនទាន់មានគណនីទេ? <a href="#" onclick="showSignup()">ចុះឈ្មោះឥឡូវនេះ</a></p>
+            </div>
+            <div class="social-login">
+                <p>ឬចូលជាមួយ</p>
+                <div class="social-buttons">
+                    <button class="social-btn facebook">
+                        <i class="fa-brands fa-facebook"></i> Facebook
+                    </button>
+                    <button class="social-btn google">
+                        <i class="fa-brands fa-google"></i> Google
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="container">
+        <div class="content">
+            <div class="box-content">
+                <div class="left">
+                    <div class="box-left">
+                        <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/week-(54)/66aaf24a70209_1722479160_medium.jpg" alt="">
+                        <div class="position">
+                            <p>កម្សាន្ដ</p>
+                        </div>
+                        <div class="time">
+                            12:00 pm
+                        </div>
+                        <div class="title">
+                            <h2>ចេញពីបាត់ដំបងទៅ​ សៀមរាប​ អាចធ្វើដំណើរបានតាមការណូតបាន​ហើយចាប់ពីខែសីហានេះតទៅ។</h2>
+                            <p>មន្ទីទេសចរណ៍ខេត្តបាត់ដំបងបានឪ្យដឹងថា ស​ម្រាប់ភ្ញៀវទេសចរណ៍ជាតិ និងអន្តរជាតិដែលមានបំណងធ្វើដំណើរតាមការណូត​ ពីបាត់ដំបងទៅសៀមរាប ចាប់ពីថ្ងៃទី០១​ ខែសីហា ឆ្នាំ២០២៤ នេះតទៅ​ ដោយក្រុមហ៊ុនទូកទេសចរណ៍ បើកដំណើរការឡើងវិញ។</p>
+                        </div>
+                    </div>
+                    <div class="box-right">
+                        <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Srey-Sovandara/Srey-Sovandara-1/66aad81063fd3_1722472440_medium.png" alt="">
+                        <div class="position">
+                            <p>កីឡា</p>
+                        </div>
+                        <div class="time">
+                            12:00 pm
+                        </div>
+                        <div class="title">
+                            <h2>Manchester City ត្រូវ​ពិន័យ​​ជា​​ប្រាក់​២.០៩​លាន​ផោន​​​ដោយ​...​</h2>
+                            <p>​ក្លឹប​បាល់ទាត់​ Manchester City ត្រូវ​ពិន័យ​ជា​​ប្រាក់​ប្រមាណ​២.០៩ លាន​ផោន​ដោយ​សារ​តែ​ការ​មិន​គោរព​ពេលវេលា​ប្រកួត​​ម្ដង​ហើយ​ម្ដង​ទៀត។​</p>
+                        </div>
+                    </div>
+                    <div class="box-left">
+                        <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/week-(54)/66ab0d2d977d5_1722486060_medium.jpg" alt="">
+                        <div class="position">
+                            <p>បច្ចេកវិទ្យា</p>
+                        </div>
+                        <div class="time">
+                            12:00 pm
+                        </div>
+                        <div class="title">
+                            <h2>Toyota Cambodia បញ្ចេញ​វីដេអូអំពីរថយន្តប្រើថាមពលអ៊ីដ្រូសែន</h2>
+                            <p>Toyota Cambodia ទើបតែបញ្ចេញ​វីដេអូមួយ​ដែល​បង្ហាញ​ពីសក្តានុពល​របស់ថាមពលអ៊ីដ្រូសែន (H2) ដែល​ក្រុមហ៊ុន​នេះ ជឿជាក់ថា ​វាជាប្រភព​ថាមពល​​មួយ​ដែល​ចូលរួមចំណែក​ដល់​អនាគត​ប្រកបដោយ​និរន្តភាព។</p>
+                        </div>
+                    </div>
+                    <div class="box-right">
+                        <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/Week-(52)/669888807f8b8_1721272440_medium.jpg" alt="">
+                        <div class="position">
+                            <p>ជីវិតនិងសង្គម</p>
+                        </div>
+                        <div class="time">
+                            12:00 pm
+                        </div>
+                        <div class="title">
+                            <h2>កម្ពុជា បង្ហាញទំនុកចិត្ដ និងឱកាសវិនិយោគថ្មីៗសម្រាប់វិនិយោគិន</h2>
+                            <p>វេទិកា សហគ្រិនកំពូល និងពានរង្វាន់សហគ្រិនស្ដ្រីឆ្នើមអាស៊ាន(AWEN) ឆ្នាំ២០២៤ បានប្រកាសបើក និងដំណើរការយ៉ាងរលូនរហូតដល់វគ្គចុងក្រោយ។</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="ads-top">
+                        <img src="https://ads.sabay.com/images/973fbb84371718a4acebcbbba785af02.jpg" alt="">
+                    </div>
+                    <div class="ads-bot">
+                        <img src="https://ads.sabay.com/images/973fbb84371718a4acebcbbba785af02.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-video">
+        <div class="video-body">
+            <div class="vdo">
+                <div class="video-position">
+                    <h2>វីដេអូ ></h2>
+                </div>
+            </div>
+            <div class="video-content">
+                <div class="video-top">
+                    <div class="vdo-box">
+                        <div class="video-image">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b1d067759e7_1722929220_medium.jpg" alt="">
+                        </div>
+                        <div class="title-vdo">
+                            <p>ទស្សនាវីដេអូ ផ្លូវកង់ដែលអមដោយ​ទេសភាព​ដ៏ស្រស់ស្អាត ក្នុងរមណីយដ្ឋានអង្គរ។</p>
+                        </div>
+                    </div>
+                    <div class="vdo-box">
+                        <div class="video-image">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Korea/Korean-266/66a9a035b9166_1722392580_medium.png" alt="">
+                        </div>
+                        <div class="title-vdo">
+                            <p>មុនដល់ថ្ងៃស្រែកហ៊ោ មករម្លឹកបទចាស់ៗដែលរំពឹងថាបន្លឺរំពងពេញការប្រគំតន្ត្រីពិសេសរបស់ 2NE1។</p>
+                        </div>
+                    </div>
+                    <div class="vdo-box">
+                        <div class="video-image">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/Week-(52)/66973dcce91ae_1721187780_medium.jpg" alt="">
+                        </div>
+                        <div class="title-vdo">
+                            <p>Toyota Cambodia បញ្ចេញ​វីដេអូអំពីរថយន្តប្រើថាមពលអ៊ីដ្រូសែន ដែលរំពឹងនាំចូលមកលក់ក្នុងស្រុក។</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-bottom">
+                    <div class="box-content-vdo">
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Korea/Korean-265/667b933968687_1719374640_medium.png" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>Lee Youngji និង D.O (EXO) បាន​បង្ហាញមុខរួមគ្នាក្នុងវីដេអូបទចម្រៀងថ្មី មានចំណងជើងថា “Small Girl”។</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/May(3)/Week-(43)/66470ef10c651_1715932860_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>BYD ចេញឡានភីកអាប់ Hybrid ថ្មី សាកភ្លើងក៏បាន ហើយមានការ៉ាអូខេទៀត។</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/May(3)/Week-(45)/66583422622e8_1717056540_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>BYD ទើបតែ​ចេញរថយន្តថ្មីអាចបើកដល់ ២១០០គីឡូម៉ែត្រ ដោយគ្រាន់តែចាក់សាំងមួយពេញតែម្តងប៉ុណ្ណោះ។</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Commercial/Ent-Album/Ice-watch/iwatch-4_1024_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>ឡើងកប់! កីឡាករ​បាល់ទាត់ ប៉ះ​តារា​បង្ហាញម៉ូដ​ បង្អួត​សម្រស់​ម្យ៉ាង​ម្នាក់​នៅ​ សូរិយា ម្សិលមិញ។</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="box-content-vdo">
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Korea/Korean-266/6684b57f31c02_1719973200_medium.png" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>ផ្លូវការ! កម្មវិធីដើរលេងរបស់ Jimin និង Jungkook នឹងចេញផ្សាយលើ Disney+ ឆាប់ៗ។</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b19a834865e_1722915420_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>ហេតុអ្វីប្រទេសថៃ មិនមានប្រេនរថយន្តផ្ទាល់ខ្លួន?</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2023/September(2)/Week(5)/650cf94096fcb_1695349020_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>នាយករដ្ឋមន្រ្តីថៃ នឹង​ទៅជួប Elon Musk និយាយ​រឿង​ផលិត​រថយន្តអគ្គិសនី Tesla។</p>
+                            </div>
+                        </div>
+                        <div class="video">
+                            <div class="video-image-bot">
+                                <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/March(4)/Last-Week(1)/6603e58859684_1711531380_medium.jpg" alt="">
+                            </div>
+                            <div class="title-vdo-bot">
+                                <p>រដ្ឋ​សភាថៃ អនុម័តច្បាប់អនុញ្ញាតឱ្យរៀបការភេទដូចគ្នា។</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-content">
+        <div class="content-position">
+            <div class="entertain">
+                <h2>កម្សាន្ដ ></h2>
+            </div>
+        </div>
+        <div class="content-body">
+            <div class="content-body-left">
+                <div class="content-body-left-top">
+                    <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Others/Other-110/66b2d5f373b15_1722996180_medium.jpg" alt="">
+                </div>
+                <div class="content-body-left-bot">
+                    <h2>លោកជំទាវបណ្ឌិត ពេជ្រ ចន្ទមុន្នី ផ្ដល់អនុសាសន៍៦ចំណុចសំខាន់ៗ ដល់ប្រធានសមាគមសិល្បករខ្មែរ។</h2>
+                </div>
+            </div>
+            <div class="content-body-right">
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/China/Chinese-54/66b1915c72753_1722913080_medium.png" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>លី តាវហួ បង្ហាញតិកនិចធ្វើឲ្យសម្រស់នៅតែសង្ហាដូចខ្ទង់ ៤០ ទោះសព្វថ្ងៃអាយុ ៦២ ក៏ដោយ។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Korea/Korean-267/66ab1697ea69e_1722488460_medium.png" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>អ្នកដឹកនាំរឿង "Squid Game"​ ប្រកាសថ្ងៃចេញផ្សាយ រឿងថ្មីរដូវកាលទី ២ និងទី ៣។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Chin-Sopheak/TD-8/669e220e5e3db_1721639400_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ស្ងាត់មួយប្រាវ! តារារ៉េប King Chi & RuthKo ត្រៀមប៉ះសម្តីគ្នាម្តងទៀត ក្នុងកម្មវិធីថ្មីរបស់។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Chin-Sopheak/TD-8/669765941ec68_1721197920_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ពូកែណាស់ ហេង សុរៈផុស្សតី កុមារីកម្ពុជាម្នាក់គត់ ត្រូវអញ្ញើញឱ្យដើរម៉ូដកម្មវិធីដ៏ធំ។</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Others/Other-96/660bb6b3a6d1e_1712043660_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>តារាល្បីៗជាច្រើនរូបនឹងមានមុខរួមគ្នានៅកម្មវិធីពិសេសរបស់ Magnum Cambodia។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Others/Other-109/66a203157f286_1721893620_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ធនាគារ ស្ថាបនា ទទួលយក UnionPay International (UPI)។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Pav-Sreypich/1010/66a9a95babf54_1722394920_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>Halsey៖ "ពេលធ្លាក់ខ្លួនឈឺ បំណងប្រាថ្នាធំបំផុតគឺចង់ធូស្រាលឡើងវិញ"។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b2e03bd571a_1722998820_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ទៅលេងភ្នំគូលែន បើចង់​ទៅដល់គ្រប់សព្វកន្លែងទាំងអស់ មិនដឹងចាយពេលប៉ុន្មាន។</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-content">
+        <div style="border-bottom: 3px solid rgb(114, 114, 244) ;" class="content-position">
+            <div style="background-color:rgb(114, 114, 244); width: 140px; height: 50px;" class="entertain">
+                <h2>បច្ចេកវិទ្យា ></h2>
+            </div>
+        </div>
+        <div class="content-body">
+            <div class="content-body-left">
+                <div class="content-body-left-top">
+                    <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b3396259c58_1723021620_medium.jpg" alt="">
+                </div>
+                <div style="background-color:rgb(114, 114, 244); height: 40%;" class="content-body-left-bot">
+                    <h2>បើកឡានផ្លូវឆ្ងាយ ពេលឈប់សម្រាកម្តងៗ មិនចាំបាច់ត្រូវ​បើកគម្របម៉ាស៊ីនឱ្យឆាប់ត្រជាក់ឡើយ។</h2>
+                </div>
+            </div>
+            <div class="content-body-right">
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b32422029ac_1723016220_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>គន្លឹះ និងទម្លាប់ល្អ ៥យ៉ាង ក្នុងការថតរូបដោយប្រើទូរសព្ទដៃឪ្យបានល្អជាងមុន។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Others/Other-110/66b202cd6e925_1722942120_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ចំណុចពិសេសៗរបស់រថយន្ត Ford Territory Dark Edition ស៊េរីឆ្នាំ ២០២៥។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Ent-Int/Others/Other-110/66b19fded68c1_1722916800_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>រថយន្តស៊េរីទំនើបៗជាច្រើនគ្រឿងនឹងប្រមូលផ្ដុំគ្នាក្នុងមហាព្រឹត្តិការណ៍ Gumball 3000។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b19f971ab99_1722916740_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ធ្វើម៉េចទើបដឹងថា មួយណាជា​ប្រេងហ្ស៊ីន មួយណាក្លែងក្លាយ​?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b19a834865e_1722915420_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>
+                                ហេតុអ្វីប្រទេសថៃ មិនមានប្រេនរថយន្តផ្ទាល់ខ្លួន?</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/week-(54)/66ac5c4288bd6_1722571800_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ក្រុមហ៊ុន​រថយន្ត​ជប៉ុន៣ បង្កើត​សម្ព័ន្ធភាព​ត្រីកោណ​អភិវឌ្ឍន៍ EV។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/TECH-KK/KOSAL/kosal075/66ab11fbce865_1722487260_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ធនាគារ វីង, Wingmarket, Wingmall និង OPPO។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/Feb/Week-(31)/65cd8a159f4b8_1707969000_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ថាមិនត្រូវ! Samsung អាចនឹងបញ្ចេញ​ស្មាតហ្វូន 6G ក្រោយ​ចូលរួម​ក្នុងគម្រោង NextG។</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-content">
+        <div style="border-bottom: 3px solid lime ;" class="content-position">
+            <div style="background-color: lime; width: 180px; height: 50px; " class="entertain">
+                <h2>ជីវិតនិងសង្គម ></h2>
+            </div>
+        </div>
+        <div class="content-body">
+            <div class="content-body-left">
+                <div class="content-body-left-top">
+                    <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/International-Sports/Freelancer-Sport/football(135)/66b34dfed0372_1723026900_medium.jpg" alt="">
+                </div>
+                <div style="background-color: lime; height: 40%;" class="content-body-left-bot">
+                    <h2>ចេកចៀន​ជា​ចំណីដ៏ពេញនិយម​មួយ​នៅ​ស្រុក​ខ្មែរ និង​តំបន់​អាស៊ីអាគ្នេយ៍​ និងនៅបណ្ដាលប្រទេស​មួយចំនួនទៀត។</h2>
+                </div>
+            </div>
+            <div class="content-body-right">
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b2f53eb7158_1723004220_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>មកស្គាល់​ផ្លូវវែងជាងគេបង្អស់ក្នុងពិភពលោក ប្រវែង ៣០០០០គ.ម ឆ្លងកាត់​១៤ប្រទេស។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b2e03ddfdef_1722998820_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ក្រសួង​ទេសចរណ៍ បានបង្ហាញផែនទីទេសចរណ៍នៅ​ក្នុងឧទ្យានជាតិ។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/International-Sports/Freelancer-Sport/football(135)/66b20be8862f2_1722944460_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>មកដឹងពីសម្បត្តិ​បេតិកភណ្ឌ​ពិភពលោក នៅ​អាស៊ីអាគ្នេយ៍។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b1d067759e7_1722929220_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ទស្សនាវីដេអូ ផ្លូវកង់ដែលអមដោយ​ទេសភាព​ដ៏ស្រស់ស្អាត ក្នុងរមណីយដ្ឋានអង្គរ។</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/August(4)/week-(55)/66b18a0385abf_1722911220_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ព្រែកជីកស៊ុយអេ និងព្រែកជីកប៉ាណាម៉ា ភ្ជាប់សមុទ្រនិងសមុទ្រ។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/International-Sports/Freelancer-Sport/football(134)/66b08abb30c0c_1722845880_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>
+                                ទួរគី​បិទ​បណ្ដាញសង្គម​អ៊ីស្តាក្រាម ដោយ​មិន​ផ្ដល់​មូលហេតុ។
+                            </p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/TECH-KK/KOSAL/kosal075/66b06729828ed_1722836760_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>វឌ្ឍនៈ ប្រ៊ូវើរី និងក្រុមហ៊ុន បុត្រសម្ព័ន្ធរបស់ វឌ្ឍនៈ គ្រុប ប្រារព្ធពិធីទូងស្គរអបអរ។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/Samphy-2024/July(5)/week-(54)/66ac9423b2a3e_1722586140_medium.jpeg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>សម័យរាជវង្ស​ឈីង សង់មហាកំពែង! តែដឹងអត់ មានសម័យរាជវង្សចិនមួយទៀត។</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-content">
+        <div style="border-bottom: 3px solid orange;" class="content-position">
+            <div style="background-color: orange;" class="entertain">
+                <h2>កីឡា ></h2>
+            </div>
+        </div>
+        <div class="content-body">
+            <div class="content-body-left">
+                <div class="content-body-left-top">
+                    <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Srey-Sovandara/Srey-Sovandara-1/66b40dfb3540c_1723076040_medium.png" alt="">
+                </div>
+                <div style="background-color: orange; height: 40%;" class="content-body-left-bot">
+                    <h2>​​ដោយ​សារ​កៅអី​​ដឹក​នាំ​អង់គ្លេស​​នៅ​ទំនេរ​​​​ ឥឡូវ​​​បុរស​ម្នាក់​​នេះ​កំពុង​​​ស្ថិត​ក្នុង​ជម្រើស​។</h2>
+                </div>
+            </div>
+            <div class="content-body-right">
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/Volleyball(2)/U20/Volleyball(8)/66b2cf0672ce5_1722994380_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>Nishida, Kentaro ប្រកាសចូលនិវត្តន៍ពីជម្រើសជាតិជប៉ុន ខណៈគ្រូបង្វឹកសញ្ជាតិបារាំង​។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/Volleyball(2)/U20/Volleyball(8)/66b38e28510ed_1723043340_medium.jpeg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>
+                                អបអរសាទរ! ក្រុមជម្រើសជាតិប៉ូឡូញ ទម្លាក់ USA ឡើងវគ្គផ្ដាច់ព្រ័ត្រ។
+                            </p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/International-Sports/Freelancer-Sport/football(135)/66b3586874a33_1723029600_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>កីឡាករ​ដែល​មាន​ប្រាក់​ពលកម្ម​​ខ្ពស់​ជាង​គេ​នៅ​ Man Utd នៅ​ក្នុង​ពេល​នេះ​។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/International-Sports/Freelancer-Sport/football(114)/6572fba723f69_1702034340_medium.jpeg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>
+                                អនាគត​ Sancho នៅ​បិសាច​ក្រហម​កំពុង​ស្រពិចស្រពិល។
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="content-body-right-image">
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/Volleyball(2)/U20/Volleyball(8)/66b30f4784f54_1723010880_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>WOW! ពានរង្វាន់​បាល់ទះធំៗចំនួន៦ នឹងចាប់ផ្ដើមក្នុងពេលឆាប់ៗនេះ។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/Local-Sports/Autor-racing/OFF-ROAD2/66b3112df384b_1723011360_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>វង្ស គឹមហួត៖ ឆ្លងតាមបទពិសោធន៍​តាំង​ឆ្នាំ​២០១៣​ ក្រុម VKH Rally កម្ពុជា​រំពឹង​...</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Sport-News/Local-Sports/Hap-Kido/Hapkido-3/66b30124af552_1723007220_medium.jpg" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>ហាប់គីដូ​ប្រកួត​អន្តរជាតិ​លើក​ទី១​ កម្ពុជា​ជាប់​ចំណាត់ថ្នាក់​លេខ២​ មាន​ការ​កោតសរសើរ​។</p>
+                        </div>
+                    </div>
+                    <div class="content-top-img">
+                        <div class="content-img">
+                            <img src="https://cdn.sabay.com/cdn/media.sabay.com/media/sabay-news/Srey-Sovandara/Srey-Sovandara-1/66b2bfdf27d33_1722990540_medium.png" alt="">
+                        </div>
+                        <div class="content-title">
+                            <p>
+                                UEFA បើក​ការ​ស៊ើប​អង្កេត​​រឿង​​ប្ដូរ​​​អាជ្ញាកណ្ដាល VAR ​ក្នុង​ការ​ប្រកួត​រវាង Dynamo...<p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="foot-logo">
+                    <img width="130px" src="https://news.sabay.com.kh/img/footer-logo.png" alt="">
+                </div>
+                <div class="footer-txt">
+                    <p>​© រក្សា​សិទ្ធិ​គ្រប់​យ៉ាង​ដោយ​ Sabay ឆ្នាំ​២០២៤</p>
+                </div>
+                <a href="#">គោលការណ៍​ភាព​ឯកជន | Privacy Policy</a>
+                <div class="address">
+                    <h3>អាសយដ្ឋាន</h3>
+                    <p>
+                        អគារ​លេខ ៣០៨ មហាវិថីព្រះមុន្នីវង្ស
+                        សង្កាត់បឹងរាំង ខណ្ឌដូនពេញ
+                    </p>
+                </div>
+            </div>
+            <div class="footer-middle">
+                <h1>អំពីយើង</h1>
+                <div class="footer-middle-txt-1">
+                    <p>Sabay Digital Corporation ជា​ក្រុមហ៊ុន​ព័ត៌មាន​ឌីជីថល និង​កម្សាន្ត​ឈាន​មុខ​គេ​នៅ​កម្ពុជា។ ព័ត៌មាន​បន្ថែម</p>
+                </div>
+                <div class="footer-middle-txt-2">
+                    <p>ផលិត​ផល​ និង​ សេវាកម្ម របស់ Sabay</p>
+                </div>
+            </div>
+            <div class="footer-right">
+                <h1>ជួបគ្នានៅបណ្តាញសង្គម</h1>
+                <div class="footer-icons">
+                    <span><i class="fa-brands fa-facebook"></i></span>
+                    <span><i class="fa-brands fa-instagram"></i></span>
+                    <span><i class="fa-brands fa-youtube"></i></span>
+                    <span><i class="fa-brands fa-tiktok"></i></span>
+                    <span><i class="fa-brands fa-telegram"></i></span>
+                </div>
+                <div class="contact">
+                    <h3>    
+                        ទំនាក់ទំនង
+                    </h3>
+                    <p>info@sabay.com <br>
+                        023 228 000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="/main.js">
+</script>
+</html>
